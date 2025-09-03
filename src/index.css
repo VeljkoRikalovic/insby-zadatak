@@ -1,0 +1,20 @@
+@import url("https://db.onlinewebfonts.com/c/28b526764a3d773eff1aa59c49a50782?family=Formative+Trial");
+@import "tailwindcss";
+
+:root {
+  /* font-family: "Formative Trial", sans-serif; */
+  font-family: sans-serif;
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
